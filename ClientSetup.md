@@ -9,7 +9,7 @@ There are several tabs in the config
 * [[Presets|Config:Presets]] - Quick Starts
 * [[Danger Zone|Config:Danger]] - Wipe Data
 
-##Mandatory Fields
+## Mandatory Fields
 If these fields are not set, a server can not be started
 
 * System/Headless Location - Directory of the Neos Headless Client, NOT Neos itself.
