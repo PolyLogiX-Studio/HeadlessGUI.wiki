@@ -6,5 +6,12 @@ There are several tabs in the config
 * [[Visual|Config:Visual]] - Change the Look of HeadlessCore
 * [[Account|Config:Account]] - Neos & PolyLogiX Account Setup
 * [[Server|Config:Server]] - Server Settings
-* [[Presets|Config:Presets] - Quick Starts
+* [[Presets|Config:Presets]] - Quick Starts
 * [[Danger Zone|Config:Danger]] - Wipe Data
+
+##Mandatory Fields
+If these fields are not set, a server can not be started
+
+* System/Headless Location - Directory of the Neos Headless Client, NOT Neos itself.
+* Account/Neos Account - This is required to communicate with Neos and start the Client
+* TBD
