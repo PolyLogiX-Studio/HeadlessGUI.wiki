@@ -1,0 +1,1 @@
+This is HeadlessCore, a Custom build wrapper for the Neos Headless Client
