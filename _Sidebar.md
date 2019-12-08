@@ -1,4 +1,4 @@
 * [[Introduction|Introduction]]
 * [[Setting up the Client|ClientSetup]]
-* [[PolyLogiX]PolyLogiX Studio]]
+* [[PolyLogiX|PolyLogiX Studio]]
 * [[FAQ|FAQ]]
