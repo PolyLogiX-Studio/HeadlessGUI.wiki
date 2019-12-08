@@ -1,0 +1,10 @@
+Setting up the client requires a few thing.
+Open the program config with **CTRL+P** or through the menu in the top left.
+
+There are several tabs in the config
+* [[System|Config:System]] - IO, File Paths, Hosts
+* [[Visual|Config:Visual]] - Change the Look of HeadlessCore
+* [[Account|Config:Account]] - Neos & PolyLogiX Account Setup
+* [[Server|Config:Server]] - Server Settings
+* [[Presets|Config:Presets] - Quick Starts
+* [[Danger Zone|Config:Danger]] - Wipe Data
