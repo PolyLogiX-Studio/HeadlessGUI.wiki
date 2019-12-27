@@ -6,7 +6,7 @@ There are several tabs in the config
 * [[Visual|Config:Visual]] - Change the Look of HeadlessCore
 * [[Account|Config:Account]] - Neos & PolyLogiX Account Setup
 * [[Server|Config:Server]] - Server Settings
-* [[Presets|Config:Presets]] - Quick Starts
+* [[Scripts|Config:Scripts]] - Scripts and Plugins
 * [[Danger Zone|Config:Danger]] - Wipe Data
 
 ## Mandatory Fields
